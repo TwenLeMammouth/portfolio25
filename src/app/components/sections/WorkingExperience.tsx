@@ -88,7 +88,7 @@ export default function WorkingExperience({ experiences, locations, trips }: Pro
                 onClick={reset}
                 className="flex-1 py-1 md:py-2 text-sm md:text-lg bg-[#12DD88]/80 hover:bg-[#12DD88] text-black font-bold rounded-md shadow-md"
               >
-                Beggining
+                Beginning
               </button>
               <button
                 onClick={goToNext}
