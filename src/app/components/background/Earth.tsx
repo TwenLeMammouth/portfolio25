@@ -62,7 +62,7 @@ function GlobeScene({ experiences, locations, trips, focusIdx, paused }: EarthCa
   // Trouver la location de l'expérience active
   const targetLoc: Location = useMemo(() => {
     const exp = experiences[focusIdx]
-    return locations.find(loc => loc.city === exp.location.city) || locations[0]
+    return locations.find(loc => loc.city === exp?.location?.city) || locations[0]
   }, [focusIdx, experiences, locations])
 
   // Initialisation du globe

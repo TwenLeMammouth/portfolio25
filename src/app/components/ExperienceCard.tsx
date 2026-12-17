@@ -30,13 +30,15 @@ export default function ExperienceCard({ experience }: Props) {
       {/* Header (logo + titre + dates) */}
       <div className="flex justify-start items-center gap-4 mb-2 md:mb-4">
         <div className="relative w-12 h-12 md:w-24 md:h-24 flex-shrink-0">
-          <Image
-            src={experience.companyImageUrl}
-            alt={experience.company}
-            fill
-            sizes="96px"
-            className="object-cover rounded-full border border-white/20 shadow-sm"
-          />
+          {experience.companyImageUrl && (
+            <Image
+              src={experience.companyImageUrl}
+              alt={experience.company}
+              fill
+              sizes="96px"
+              className="object-cover rounded-full border border-white/20 shadow-sm"
+            />
+          )}
         </div>
         <div className="flex flex-col w-full">
           <h3 className="text-md md:text-2xl font-bold text-white">{experience.jobTitle}</h3>
